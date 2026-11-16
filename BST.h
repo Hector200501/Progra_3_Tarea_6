@@ -31,6 +31,7 @@ private:
 
 public:
   BST() = default;
+  Nodo* getRaiz() const { return raiz; }
   BST(const BST&) = delete;
   BST& operator=(const BST&) = delete;
 
